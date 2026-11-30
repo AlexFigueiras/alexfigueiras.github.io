@@ -1,0 +1,9 @@
+{
+  "versao_codigo": 55,
+  "versao_nome": "1.1.4",
+  "versao_minima": 55,
+  "obrigatoria": false,
+  "titulo": "Atualização necessária",
+  "mensagem": "Atualize o Cérebro Musculoso para continuar com o ranking, os grupos e o login com Google funcionando.",
+  "url_playstore": "https://play.google.com/store/apps/details?id=com.bosyn.cerebromusculoso"
+}
