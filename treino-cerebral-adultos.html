@@ -1,0 +1,440 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Cérebro Musculoso: treino cognitivo para adultos</title>
+<meta name="description" content="Programa diário de treino cognitivo para adultos: check-up de 7 áreas, plano de uns 10 minutos por dia e evolução em números. Memória, foco e raciocínio.">
+<meta name="theme-color" content="#060E18">
+<link rel="canonical" href="https://alexfigueiras.github.io/treino-cerebral-adultos.html">
+<link rel="icon" type="image/png" href="lp/img/icone-64.png">
+<link rel="apple-touch-icon" href="lp/img/icone-192.png">
+
+<meta property="og:site_name" content="Cérebro Musculoso">
+<meta property="og:title" content="Memória também se treina. Treino cognitivo para adultos.">
+<meta property="og:description" content="Check-up de 7 áreas, plano diário de uns 10 minutos e evolução em números.">
+<meta property="og:image" content="https://alexfigueiras.github.io/lp/img/og-memoria.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="628">
+<meta property="og:url" content="https://alexfigueiras.github.io/treino-cerebral-adultos.html">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+
+<link rel="preload" href="lp/fonts/figtree-latin-800-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="lp/fonts/noto-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+
+<style>
+  @font-face{font-family:Figtree;font-weight:700;font-display:swap;src:url(lp/fonts/figtree-latin-700-normal.woff2) format("woff2")}
+  @font-face{font-family:Figtree;font-weight:800;font-display:swap;src:url(lp/fonts/figtree-latin-800-normal.woff2) format("woff2")}
+  @font-face{font-family:"Noto Sans";font-weight:400;font-display:swap;src:url(lp/fonts/noto-sans-latin-400-normal.woff2) format("woff2")}
+  @font-face{font-family:"Noto Sans";font-weight:600;font-display:swap;src:url(lp/fonts/noto-sans-latin-600-normal.woff2) format("woff2")}
+  @font-face{font-family:"Roboto Mono";font-weight:600;font-display:swap;src:url(lp/fonts/roboto-mono-latin-600-normal.woff2) format("woff2")}
+
+  :root{
+    --fundo:#060E18;
+    --fundo-2:#0B1726;
+    --cartao:#0F1C2E;
+    --linha:rgba(148,178,214,.16);
+    --texto:#F2F5F9;
+    --texto-2:#A9B8CC;
+    --texto-3:#7C8CA3;
+    --marca:#D1336F;
+    --marca-escura:#B32A5E;
+    --marca-texto:#F06292;
+    --ciano:#2CD4E8;
+    --titulo:Figtree,system-ui,sans-serif;
+    --corpo:"Noto Sans",system-ui,sans-serif;
+    --mono:"Roboto Mono",ui-monospace,monospace;
+    --raio:18px;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+  body{
+    background:var(--fundo);
+    background-image:radial-gradient(900px 600px at 85% -10%,rgba(209,51,111,.16),transparent 60%),
+                     radial-gradient(800px 500px at -10% 30%,rgba(44,212,232,.08),transparent 60%);
+    background-repeat:no-repeat;
+    color:var(--texto);font:400 17px/1.6 var(--corpo);
+    -webkit-font-smoothing:antialiased;
+    padding-bottom:calc(84px + env(safe-area-inset-bottom));
+  }
+  img{display:block;max-width:100%;height:auto}
+  a{color:inherit}
+  .largura{width:100%;max-width:1040px;margin:0 auto;padding:0 20px}
+
+  /* topo */
+  .topo{display:flex;align-items:center;gap:12px;padding-top:18px;padding-bottom:18px}
+  .topo img{width:40px;height:40px;border-radius:11px}
+  .topo b{font:700 17px/1.2 var(--titulo);display:block}
+  .topo small{color:var(--texto-3);font-size:13px}
+
+  /* herói */
+  .heroi{display:grid;gap:28px;padding-top:16px;padding-bottom:40px;align-items:center}
+  .selo{display:inline-block;font:600 12px/1 var(--mono);letter-spacing:.14em;text-transform:uppercase;
+        color:var(--marca-texto);border:1.5px solid var(--marca-texto);border-radius:999px;padding:9px 14px}
+  h1{font:800 clamp(38px,10vw,62px)/1.04 var(--titulo);letter-spacing:-.02em;margin:18px 0 14px}
+  h1 em{font-style:normal;color:var(--marca-texto)}
+  .sub{color:var(--texto-2);font-size:18px;max-width:34em}
+  .acoes{margin-top:24px;display:flex;flex-direction:column;gap:10px;align-items:flex-start}
+  .botao{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:56px;padding:0 26px;
+         background:var(--marca);color:#fff;text-decoration:none;border-radius:14px;
+         font:700 18px/1 var(--titulo);letter-spacing:.01em;transition:background .15s}
+  .botao:hover{background:var(--marca-escura)}
+  .botao:focus-visible{outline:3px solid var(--ciano);outline-offset:3px}
+  .botao svg{width:20px;height:20px;flex:none}
+  .nota-botao{color:var(--texto-3);font-size:14px}
+  .heroi-img{position:relative;max-width:360px;justify-self:center;width:100%}
+  .heroi-img img{border-radius:var(--raio);border:1px solid var(--linha);box-shadow:0 30px 80px rgba(0,0,0,.5)}
+  .ilustrativo{font:600 10.5px/1 var(--mono);letter-spacing:.12em;color:var(--texto-3);text-transform:uppercase;margin-top:10px;text-align:right}
+
+  /* faixas */
+  section{padding:44px 0}
+  .faixa{background:var(--fundo-2);border-top:1px solid var(--linha);border-bottom:1px solid var(--linha)}
+  h2{font:800 clamp(28px,7vw,40px)/1.12 var(--titulo);letter-spacing:-.015em;margin-bottom:10px}
+  h2 em{font-style:normal;color:var(--ciano)}
+  .intro{color:var(--texto-2);margin-bottom:26px;max-width:38em}
+
+  /* identificação */
+  .lista-dor{display:grid;gap:12px;list-style:none}
+  .lista-dor li{background:var(--cartao);border:1px solid var(--linha);border-radius:14px;padding:16px 18px 16px 50px;position:relative}
+  .lista-dor li::before{content:"";position:absolute;left:18px;top:21px;width:16px;height:16px;border-radius:50%;
+                        border:2px solid var(--marca-texto)}
+  .lista-dor b{font-weight:600}
+
+  /* passos */
+  .passos{display:grid;gap:18px;counter-reset:p}
+  .passo{background:var(--cartao);border:1px solid var(--linha);border-radius:var(--raio);overflow:hidden;display:flex;flex-direction:column}
+  .passo .txt{padding:20px 20px 6px}
+  .passo .num{font:600 12px/1 var(--mono);letter-spacing:.14em;color:var(--ciano);text-transform:uppercase}
+  .passo h3{font:700 22px/1.2 var(--titulo);margin:8px 0 6px}
+  .passo p{color:var(--texto-2);font-size:16px}
+  .passo img{margin-top:auto}
+  .passo .ilustrativo{padding:0 16px 12px}
+
+  /* exercícios */
+  .grade-ex{display:grid;gap:14px}
+  .ex{background:var(--cartao);border:1px solid var(--linha);border-radius:var(--raio);overflow:hidden}
+  .ex .txt{padding:18px 18px 4px}
+  .ex .area{font:600 11.5px/1 var(--mono);letter-spacing:.14em;color:var(--marca-texto);text-transform:uppercase}
+  .ex h3{font:700 20px/1.25 var(--titulo);margin:8px 0 4px}
+  .ex p{color:var(--texto-2);font-size:15.5px}
+  .ex img{aspect-ratio:540/620;object-fit:cover}
+
+  /* planos */
+  .planos{display:grid;gap:14px}
+  .plano{background:var(--cartao);border:1px solid var(--linha);border-radius:var(--raio);padding:22px}
+  .plano h3{font:700 21px/1.2 var(--titulo);margin-bottom:10px}
+  .plano ul{list-style:none;display:grid;gap:8px;color:var(--texto-2);font-size:16px}
+  .plano li{padding-left:24px;position:relative}
+  .plano li::before{content:"";position:absolute;left:2px;top:.55em;width:9px;height:9px;border-radius:2px;background:var(--ciano)}
+  .plano.clube{border-color:rgba(240,98,146,.45)}
+  .plano.clube li::before{background:var(--marca-texto)}
+
+  /* perguntas */
+  details{background:var(--cartao);border:1px solid var(--linha);border-radius:14px;padding:0 18px;margin-bottom:10px}
+  summary{cursor:pointer;list-style:none;padding:17px 28px 17px 0;font:700 17px/1.35 var(--titulo);position:relative}
+  summary::-webkit-details-marker{display:none}
+  summary::after{content:"+";position:absolute;right:0;top:13px;font:400 24px/1 var(--corpo);color:var(--texto-3)}
+  details[open] summary::after{content:"–"}
+  details p{color:var(--texto-2);padding:0 0 18px;font-size:16px}
+
+  /* chamada final */
+  .final{text-align:center}
+  .final .acoes{align-items:center}
+  .aviso{color:var(--texto-3);font-size:14px;max-width:40em;margin:26px auto 0}
+
+  footer{border-top:1px solid var(--linha);padding:26px 0 30px;color:var(--texto-3);font-size:14px}
+  footer nav{display:flex;flex-wrap:wrap;gap:8px 18px;margin-top:8px}
+  footer a{color:var(--texto-2)}
+
+  /* barra fixa (celular) */
+  .barra{position:fixed;left:0;right:0;bottom:0;z-index:20;padding:12px 16px calc(12px + env(safe-area-inset-bottom));
+         background:rgba(6,14,24,.94);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);
+         border-top:1px solid var(--linha);display:flex;align-items:center;gap:12px;
+         transform:translateY(110%);transition:transform .25s ease}
+  .barra.visivel{transform:none}
+  .barra img{width:40px;height:40px;border-radius:10px;flex:none}
+  .barra .t{flex:1;min-width:0;font:700 15px/1.2 var(--titulo)}
+  .barra .t small{display:block;font:400 12.5px/1.3 var(--corpo);color:var(--texto-3)}
+  .barra .botao{min-height:46px;padding:0 18px;font-size:16px}
+
+  /* aviso de cookies (só aparece se a medição do Google Ads estiver ligada) */
+  .cookies{position:fixed;left:12px;right:12px;bottom:calc(84px + env(safe-area-inset-bottom));z-index:30;max-width:520px;margin:0 auto;
+           background:#13233A;border:1px solid var(--linha);border-radius:14px;padding:14px 16px;font-size:14px;color:var(--texto-2);
+           box-shadow:0 20px 50px rgba(0,0,0,.5);display:none}
+  .cookies.visivel{display:block}
+  .cookies div{display:flex;gap:10px;margin-top:10px}
+  .cookies button{flex:1;min-height:42px;border-radius:10px;border:1px solid var(--linha);background:transparent;color:var(--texto);font:700 15px var(--titulo);cursor:pointer}
+  .cookies button.sim{background:var(--marca);border-color:var(--marca)}
+
+  @media (min-width:760px){
+    body{padding-bottom:0}
+    .heroi{grid-template-columns:1.15fr .85fr;padding-top:40px;padding-bottom:64px}
+    section{padding:64px 0}
+    .lista-dor{grid-template-columns:1fr 1fr}
+    .passos{grid-template-columns:repeat(3,1fr)}
+    .grade-ex{grid-template-columns:repeat(3,1fr)}
+    .planos{grid-template-columns:1fr 1fr}
+    .barra{display:none}
+    .cookies{bottom:16px}
+  }
+  @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.barra{transition:none}}
+</style>
+</head>
+<body>
+
+<header class="largura topo">
+  <img src="lp/img/icone-64.png" width="40" height="40" alt="">
+  <div><b>Cérebro Musculoso</b><small>Treino cognitivo · A BOSYN Company</small></div>
+</header>
+
+<main>
+  <div class="largura heroi">
+    <div>
+      <span class="selo">Treino cognitivo para adultos 35+</span>
+      <h1>Memória também <em>se treina.</em></h1>
+      <p class="sub">Um programa diário para quem quer lembrar melhor de nomes e compromissos, manter o foco no trabalho e deixar a mente ativa. Uns 10 minutos por dia, no celular.</p>
+      <div class="acoes">
+        <a class="botao js-play" data-posicao="topo" href="https://play.google.com/store/apps/details?id=com.bosyn.cerebromusculoso&amp;referrer=utm_source%3Dgoogle%26utm_medium%3Dcpc%26utm_campaign%3Dlp_adultos35%26utm_content%3Dtopo">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 21h14"/></svg>
+          Instalar na Google Play
+        </a>
+        <span class="nota-botao">Para Android. Comece pelo check-up de 7 áreas.</span>
+      </div>
+    </div>
+    <figure class="heroi-img">
+      <img src="lp/img/checkup-radar.webp" width="540" height="620" alt="Resultado do check-up: pontuação geral 58 e um gráfico com as 7 áreas (memória, atenção, números, linguagem, lógica, espacial e planejamento)." fetchpriority="high">
+      <figcaption class="ilustrativo">Resultados ilustrativos</figcaption>
+    </figure>
+  </div>
+
+  <section class="faixa">
+    <div class="largura">
+      <h2>Isso acontece <em>com você?</em></h2>
+      <p class="intro">São esquecimentos comuns da rotina adulta. Atenção e memória de trabalho respondem a treino regular, como qualquer outra habilidade.</p>
+      <ul class="lista-dor">
+        <li><b>Esquece nomes</b> de pessoas que acabou de conhecer.</li>
+        <li><b>Entra num cômodo</b> e não lembra o que foi buscar.</li>
+        <li><b>Lê o mesmo parágrafo</b> três vezes e não guarda nada.</li>
+        <li><b>Perde um compromisso</b> no meio de mercado, dentista e reunião.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section>
+    <div class="largura">
+      <h2>Como funciona</h2>
+      <p class="intro">Sem enrolação: você mede, treina o que precisa e acompanha a evolução.</p>
+      <div class="passos">
+        <article class="passo">
+          <div class="txt">
+            <span class="num">Passo 1</span>
+            <h3>Check-up Cerebral</h3>
+            <p>7 testes curtos, um por área. Leva uns 7 minutos e vira o seu ponto de partida.</p>
+          </div>
+          <img src="lp/img/checkup-inicio.webp" width="540" height="620" loading="lazy" alt="Tela de início do Check-up Cerebral com as 7 áreas avaliadas.">
+        </article>
+        <article class="passo">
+          <div class="txt">
+            <span class="num">Passo 2</span>
+            <h3>Treino do Dia</h3>
+            <p>Escolha o objetivo (memória no dia a dia, foco no trabalho, mente ativa…) e receba um plano curto para hoje.</p>
+          </div>
+          <img src="lp/img/treino-do-dia.webp" width="540" height="620" loading="lazy" alt="Tela do Treino do Dia com objetivos como memória no dia a dia e foco no trabalho.">
+        </article>
+        <article class="passo">
+          <div class="txt">
+            <span class="num">Passo 3</span>
+            <h3>Evolução em números</h3>
+            <p>Refaça o check-up e veja o “antes → agora” de cada área.</p>
+          </div>
+          <img src="lp/img/evolucao.webp" width="540" height="620" loading="lazy" alt="Tela de evolução com as notas de cada área antes e agora.">
+          <p class="ilustrativo">Resultados ilustrativos</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="faixa">
+    <div class="largura">
+      <h2>Exercícios inspirados na <em>psicologia cognitiva</em></h2>
+      <p class="intro">São 100 exercícios em 7 áreas: memória, atenção, linguagem, lógica, espacial, cálculo e planejamento. A dificuldade se ajusta ao seu nível.</p>
+      <div class="grade-ex">
+        <article class="ex">
+          <div class="txt"><span class="area">Memória</span><h3>Blocos em sequência</h3><p>Baseado no teste de blocos de Corsi (memória de trabalho).</p></div>
+          <img src="lp/img/memoria-corsi.webp" width="540" height="620" loading="lazy" alt="Exercício de blocos em sequência.">
+        </article>
+        <article class="ex">
+          <div class="txt"><span class="area">Atenção</span><h3>Cores Trocadas</h3><p>Baseado no teste de Stroop (controle da atenção e do impulso).</p></div>
+          <img src="lp/img/atencao-stroop.webp" width="540" height="620" loading="lazy" alt="Exercício Cores Trocadas: tocar na cor da tinta, não na palavra escrita.">
+        </article>
+        <article class="ex">
+          <div class="txt"><span class="area">Planejamento</span><h3>Agenda</h3><p>Encaixe compromissos com regras e horários, como na vida real.</p></div>
+          <img src="lp/img/planejamento-agenda.webp" width="540" height="620" loading="lazy" alt="Exercício Agenda: encaixar compromissos na semana seguindo regras.">
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="largura">
+      <h2>Como usar</h2>
+      <p class="intro">Você instala, faz o check-up e decide depois se quer o programa completo.</p>
+      <div class="planos">
+        <div class="plano">
+          <h3>Sem assinatura</h3>
+          <ul>
+            <li>Check-up Cerebral de 7 áreas</li>
+            <li>Treino do Dia e os exercícios</li>
+            <li>Com anúncios entre as partidas</li>
+          </ul>
+        </div>
+        <div class="plano clube">
+          <h3>Clube Cérebro Musculoso</h3>
+          <ul>
+            <li>Treino do Dia ajustado às suas áreas mais fracas</li>
+            <li>Refazer o check-up e ver o “antes → agora”</li>
+            <li>Trilhas de 21 e 28 dias com certificado</li>
+            <li>Nenhum anúncio · planos mensal e anual pela Google Play, cancele quando quiser</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="faixa">
+    <div class="largura">
+      <h2>Perguntas comuns</h2>
+      <details>
+        <summary>Quanto tempo por dia?</summary>
+        <p>Uns 10 minutos. O check-up inicial leva uns 7 minutos e é feito uma vez; depois você pode refazê-lo para comparar.</p>
+      </details>
+      <details>
+        <summary>Serve para qualquer idade adulta?</summary>
+        <p>Sim. O programa foi pensado para adultos, com exercícios ligados à rotina: nomes, recados, compromissos, leitura e trabalho.</p>
+      </details>
+      <details>
+        <summary>Funciona no iPhone?</summary>
+        <p>Por enquanto, só no Android, pela Google Play.</p>
+      </details>
+      <details>
+        <summary>É um exame médico?</summary>
+        <p>Não. As notas mostram a sua evolução nas tarefas treinadas no app. O Cérebro Musculoso não faz diagnóstico e não substitui acompanhamento profissional.</p>
+      </details>
+    </div>
+  </section>
+
+  <section class="final">
+    <div class="largura">
+      <h2>Comece pelo seu <em>check-up</em></h2>
+      <p class="intro" style="margin-left:auto;margin-right:auto">Descubra hoje qual área da sua mente está mais forte e qual precisa de treino.</p>
+      <div class="acoes">
+        <a class="botao js-play" data-posicao="final" href="https://play.google.com/store/apps/details?id=com.bosyn.cerebromusculoso&amp;referrer=utm_source%3Dgoogle%26utm_medium%3Dcpc%26utm_campaign%3Dlp_adultos35%26utm_content%3Dfinal">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 21h14"/></svg>
+          Instalar na Google Play
+        </a>
+      </div>
+      <p class="aviso">O Cérebro Musculoso não é exame médico, não faz diagnóstico e não substitui acompanhamento profissional. Telas com notas são ilustrativas.</p>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="largura">
+    © 2026 BOSYN · Cérebro Musculoso
+    <nav>
+      <a href="politica-cerebro-musculoso.html">Política de privacidade</a>
+      <a href="termos-cerebro-musculoso.html">Termos de serviço</a>
+      <a href="mailto:contato@bosyn.com.br">contato@bosyn.com.br</a>
+    </nav>
+  </div>
+</footer>
+
+<div class="barra" id="barra" aria-hidden="true">
+  <img src="lp/img/icone-64.png" width="40" height="40" alt="">
+  <div class="t">Cérebro Musculoso<small>Treino cognitivo para adultos</small></div>
+  <a class="botao js-play" data-posicao="barra" tabindex="-1" href="https://play.google.com/store/apps/details?id=com.bosyn.cerebromusculoso&amp;referrer=utm_source%3Dgoogle%26utm_medium%3Dcpc%26utm_campaign%3Dlp_adultos35%26utm_content%3Dbarra">Instalar</a>
+</div>
+
+<div class="cookies" id="cookies" role="dialog" aria-label="Cookies de medição">
+  Usamos cookies do Google para medir quantas pessoas vêm dos anúncios. Nada é usado para identificar você. <a href="politica-cerebro-musculoso.html">Saiba mais</a>
+  <div><button type="button" id="cookies-nao">Recusar</button><button type="button" class="sim" id="cookies-sim">Aceitar</button></div>
+</div>
+
+<script>
+(function () {
+  // ===== Medição do Google Ads (desligada enquanto 'tag' estiver vazio) =====
+  // Preencha depois de criar no Google Ads a conversão de site "Clique na Play Store (LP)":
+  //   tag: 'AW-XXXXXXXXXX'   rotulo: o rótulo da conversão (a parte depois da barra em send_to)
+  var MEDICAO = { tag: '', rotulo: '' };
+
+  var PACOTE = 'com.bosyn.cerebromusculoso';
+  var CAMPANHA_PADRAO = 'lp_adultos35';
+  var q = new URLSearchParams(location.search);
+
+  // Link da Play Store com a origem no "referrer": o Firebase lê utm_* sozinho na 1ª abertura do app.
+  function linkPlay(posicao) {
+    var ref = new URLSearchParams();
+    ref.set('utm_source', q.get('utm_source') || 'google');
+    ref.set('utm_medium', q.get('utm_medium') || 'cpc');
+    ref.set('utm_campaign', q.get('utm_campaign') || CAMPANHA_PADRAO);
+    ref.set('utm_content', q.get('utm_content') || posicao);
+    ['utm_term', 'gclid', 'gbraid', 'wbraid'].forEach(function (k) { if (q.get(k)) ref.set(k, q.get(k)); });
+    return 'https://play.google.com/store/apps/details?id=' + PACOTE + '&referrer=' + encodeURIComponent(ref.toString());
+  }
+
+  var medindo = !!(MEDICAO.tag && MEDICAO.rotulo);
+  window.dataLayer = window.dataLayer || [];
+  function gtag() { dataLayer.push(arguments); }
+
+  if (medindo) {
+    // Modo de consentimento: começa negado; só grava cookies se a pessoa aceitar.
+    var escolha = null;
+    try { escolha = localStorage.getItem('lp_cookies'); } catch (e) {}
+    var ok = escolha === 'sim' ? 'granted' : 'denied';
+    gtag('consent', 'default', { ad_storage: ok, ad_user_data: ok, ad_personalization: 'denied', analytics_storage: ok });
+    var s = document.createElement('script');
+    s.async = true;
+    s.src = 'https://www.googletagmanager.com/gtag/js?id=' + encodeURIComponent(MEDICAO.tag);
+    document.head.appendChild(s);
+    gtag('js', new Date());
+    gtag('config', MEDICAO.tag);
+
+    if (!escolha) {
+      var caixa = document.getElementById('cookies');
+      caixa.classList.add('visivel');
+      var responder = function (sim) {
+        try { localStorage.setItem('lp_cookies', sim ? 'sim' : 'nao'); } catch (e) {}
+        if (sim) gtag('consent', 'update', { ad_storage: 'granted', ad_user_data: 'granted', analytics_storage: 'granted' });
+        caixa.classList.remove('visivel');
+      };
+      document.getElementById('cookies-sim').addEventListener('click', function () { responder(true); });
+      document.getElementById('cookies-nao').addEventListener('click', function () { responder(false); });
+    }
+  }
+
+  document.querySelectorAll('.js-play').forEach(function (a) {
+    var posicao = a.getAttribute('data-posicao') || 'botao';
+    a.href = linkPlay(posicao);
+    a.addEventListener('click', function () {
+      if (medindo) {
+        gtag('event', 'conversion', { send_to: MEDICAO.tag + '/' + MEDICAO.rotulo, transport_type: 'beacon' });
+      }
+    });
+  });
+
+  // Barra fixa no celular: aparece quando o botão do topo sai da tela.
+  var barra = document.getElementById('barra');
+  var alvo = document.querySelector('.heroi .botao');
+  if ('IntersectionObserver' in window && alvo) {
+    new IntersectionObserver(function (itens) {
+      var mostrar = !itens[0].isIntersecting && itens[0].boundingClientRect.top < 0;
+      barra.classList.toggle('visivel', mostrar);
+      barra.setAttribute('aria-hidden', mostrar ? 'false' : 'true');
+      barra.querySelector('a').tabIndex = mostrar ? 0 : -1;
+    }).observe(alvo);
+  }
+})();
+</script>
+</body>
+</html>
