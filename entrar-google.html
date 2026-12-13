@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="robots" content="noindex">
+  <meta name="referrer" content="no-referrer">
+  <title>Entrando… — Cérebro Musculoso</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { background: #11172a; color: #f5f2ff; font-family: system-ui, sans-serif; min-height: 100vh;
+      display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 20px; padding: 24px; text-align: center; }
+    h1 { font-size: 22px; }
+    p { color: #a9b4cc; font-size: 16px; line-height: 1.5; max-width: 340px; }
+    a.botao { display: inline-block; background: #fff; color: #11172a; font-weight: 700; font-size: 18px;
+      padding: 16px 28px; border-radius: 14px; text-decoration: none; }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body>
+  <!-- Volta do "Entrar com Google" pelo navegador (segundo caminho do app Cérebro Musculoso).
+       O Google manda o login para cá; esta página só devolve para o app. Nada é guardado nem enviado a outro lugar. -->
+  <h1 id="titulo">Voltando para o app…</h1>
+  <p id="texto">Se o app não abrir sozinho, toque no botão abaixo.</p>
+  <a class="botao" id="voltar" href="#" hidden>Voltar para o Cérebro Musculoso</a>
+  <script>
+    (function () {
+      var dados = new URLSearchParams(location.hash.slice(1));
+      var idToken = dados.get('id_token'), estado = dados.get('state'), erro = dados.get('error');
+      history.replaceState(null, '', location.pathname);   // tira o login do endereço
+      var q = new URLSearchParams();
+      if (idToken && estado) { q.set('id_token', idToken); q.set('state', estado); }
+      else { q.set('erro', erro || 'sem_login'); if (estado) q.set('state', estado); }
+      var esquema = 'cerebromusculoso://google?' + q.toString();
+      var intent = 'intent://google?' + q.toString() + '#Intent;scheme=cerebromusculoso;package=com.bosyn.cerebromusculoso;end';
+      var android = /android/i.test(navigator.userAgent);
+      var link = android ? intent : esquema;
+      var botao = document.getElementById('voltar');
+      botao.href = link;
+      botao.hidden = false;
+      if (!idToken) {
+        document.getElementById('titulo').textContent = 'O login não foi concluído';
+        document.getElementById('texto').textContent = 'Volte para o app e tente de novo.';
+      }
+      location.replace(link);
+    })();
+  </script>
+</body>
+</html>
