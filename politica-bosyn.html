@@ -21,7 +21,7 @@
 <body>
 <main>
 <h1>Política de Privacidade do BOSYN</h1>
-<p>Versão 2026-12-22. Esta política explica como o aplicativo Ouvido Musculoso, da BOSYN, trata os seus dados pessoais, em conformidade com a Lei Geral de Proteção de Dados (Lei 13.709/2018, &quot;LGPD&quot;).</p>
+<p>Versão 2026-12-24. Esta política explica como o aplicativo Ouvido Musculoso, da BOSYN, trata os seus dados pessoais, em conformidade com a Lei Geral de Proteção de Dados (Lei 13.709/2018, &quot;LGPD&quot;).</p>
 <h2>1. Quem é o responsável pelos seus dados</h2>
 <ul>
 <li>Controlador: BOSYN COMERCIO E SERVICOS LTDA (BOSYN)</li>
@@ -34,7 +34,7 @@
 <p>O Ouvido Musculoso é um programa de treino auditivo. Ele não é um dispositivo médico, não faz diagnóstico e não substitui a avaliação de um fonoaudiólogo ou de um médico otorrinolaringologista. O treino usa os seus acertos só para escolher os exercícios: ele não é um exame e não avalia a sua audição. Se você notar perda auditiva súbita, zumbido persistente, dor ou tontura, procure atendimento profissional.</p>
 <h2>3. Quais dados coletamos</h2>
 <ul>
-<li>Dados de conta: seu e-mail e sua senha. A senha é guardada pelo nosso provedor de autenticação em formato criptografado (hash); nós não temos acesso a ela.</li>
+<li>Dados de conta: seu e-mail e sua senha. A senha é guardada só em formato embaralhado e irreversível (hash); nós não temos acesso a ela.</li>
 <li>Se você entrar com o Google: o Google nos informa o seu e-mail, o seu nome, o identificador da sua conta Google e o endereço da sua foto de perfil. Não recebemos a sua senha do Google nem acesso aos seus e-mails, contatos ou arquivos.</li>
 <li>Dados de escuta, que protegemos como dados pessoais sensíveis de saúde: os resultados do treino (acertos no total e em cada som, tempos de reação, nível, relação sinal-ruído e as respostas a cada estímulo). Versões antigas do app tinham um teste com sons. Não coletamos mais esses dados; se você fez esse teste, eles ficam guardados na sua conta até você excluí-la ou pedir a eliminação (item 9).</li>
 <li>Dados de progresso: pontuação, sequência de dias, sessões realizadas e datas.</li>
@@ -67,7 +67,8 @@
 </ul>
 <h2>6. Com quem compartilhamos</h2>
 <ul>
-<li>Supabase: hospeda o nosso banco de dados e a autenticação, atuando como operador. Região de armazenamento: São Paulo, Brasil (AWS sa-east-1).</li>
+<li>Cloudflare: hospeda o nosso servidor e o nosso banco de dados, atuando como operador. Região de armazenamento: União Europeia.</li>
+<li>Resend: envia o e-mail com o código quando você pede para trocar a senha. Recebe só o seu e-mail e o código.</li>
 <li>Google Cloud Text-to-Speech: gera o áudio das palavras do treino. O serviço recebe apenas a palavra ou a frase do exercício (por exemplo, &quot;Diga sala agora&quot;), enviada pelo nosso servidor, e nenhum dado seu.</li>
 <li>Google (login): se você escolher &quot;Continuar com o Google&quot;, o Google confirma a sua identidade e nos informa os dados de conta descritos na seção 3. O uso da sua conta Google segue também a política de privacidade do Google.</li>
 <li>Google Play: processa o pagamento da assinatura PRO. O nosso servidor consulta o Google Play só para confirmar a compra, a renovação ou o cancelamento.</li>
@@ -75,11 +76,11 @@
 <li>Google Ads: só se você autorizar na segunda pergunta, recebe pelo Google Analytics o aviso de que uma etapa foi concluída (fez um treino, cumpriu a meta do dia, voltou ao app ou assinou) e a informação de qual anúncio nosso trouxe você. Nunca recebe os seus acertos, o seu nome nem o seu e-mail. O Google trata esses avisos conforme a política de privacidade dele.</li>
 <li>Autoridades públicas, quando houver obrigação legal ou ordem judicial.</li>
 </ul>
-<p>Os dados da sua conta e do treino ficam guardados no Brasil. O Google (Text-to-Speech, Google Play e Analytics) pode processar dados fora do Brasil; nesses casos, a transferência segue o art. 33 da LGPD, com as garantias oferecidas pelo Google. Os dados de uso e os avisos ao Google Ads só vão para fora do Brasil com a sua autorização específica, pedida na mesma tela (art. 33, VIII).</p>
+<p>Os dados da sua conta e do treino ficam guardados na União Europeia, que a ANPD reconhece como lugar com proteção de dados adequada (Resolução CD/ANPD nº 32/2026; art. 33, I, da LGPD). A Cloudflare, a Resend e o Google (Text-to-Speech, Google Play e Analytics) também podem processar dados em outros países; nesses casos, a transferência segue o art. 33 da LGPD, com as garantias oferecidas por cada empresa. Os dados de uso e os avisos ao Google Ads só vão para fora do Brasil com a sua autorização específica, pedida na mesma tela (art. 33, VIII).</p>
 <h2>7. Como protegemos os seus dados</h2>
 <ul>
 <li>Toda a comunicação entre o app e os nossos servidores é criptografada (HTTPS).</li>
-<li>Cada usuário só consegue acessar os próprios dados; o isolamento é aplicado no próprio banco de dados.</li>
+<li>Cada usuário só consegue acessar os próprios dados; o nosso servidor confere isso em cada pedido.</li>
 <li>Nenhuma chave de acesso privilegiada fica dentro do app.</li>
 <li>No seu aparelho, os dados ficam na área privada do app e não são incluídos em backups em nuvem.</li>
 </ul>
