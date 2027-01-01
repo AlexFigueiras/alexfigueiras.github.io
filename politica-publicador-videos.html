@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacidade Publicador de Videos</title>
+<style>
+  :root{--bg:#fbf7f1;--card:#fff;--fg:#2b2238;--muted:#6d6380;--accent:#5b3ee0;--line:#e7dfd3}
+  @media (prefers-color-scheme: dark){:root:not([data-theme="light"]){--bg:#17131f;--card:#211b2c;--fg:#efe9f6;--muted:#ada3bf;--accent:#a996ff;--line:#352d44}}
+  :root[data-theme="dark"]{--bg:#17131f;--card:#211b2c;--fg:#efe9f6;--muted:#ada3bf;--accent:#a996ff;--line:#352d44}
+  html,body{background:var(--bg)}
+  body{color:var(--fg);font:16px/1.65 system-ui,-apple-system,"Segoe UI",sans-serif;margin:0;padding:0 16px}
+  main{max-width:680px;margin:0 auto;padding:40px 0 64px}
+  h1{font-size:clamp(26px,6vw,34px);line-height:1.15;margin:0 0 6px}
+  .meta{color:var(--muted);font-size:14px;margin:0 0 8px}
+  h2{font-size:20px;color:var(--accent);margin:0 0 8px}
+  section{padding:20px 0;border-top:1px solid var(--line)}
+  p,li{max-width:65ch}
+  ul{padding-left:20px}
+  a{color:var(--accent);font-weight:600}
+  .contato{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px}
+</style>
+</head>
+<body>
+<main>
+  <h1>Política de Privacidade do Publicador de Videos</h1>
+  <p class="meta">Última atualização: 1 de janeiro de 2027</p>
+
+  <section>
+    <h2>Resumo</h2>
+    <p>O Publicador de Videos é uma ferramenta de uso próprio que envia vídeos ao canal do YouTube do próprio dono. Ele não mostra anúncios, não usa cookies e não vende dados.</p>
+  </section>
+  <section>
+    <h2>Dados que o app usa</h2>
+    <ul>
+      <li><b>Autorização da Conta Google:</b> uma chave de acesso que permite enviar vídeos ao canal (permissão <code>youtube.upload</code>). O app não recebe a senha.</li>
+      <li><b>Vídeos e textos:</b> o arquivo, o título, a descrição, as tags e a privacidade escolhidos pelo dono do canal.</li>
+      <li><b>Registro de envio:</b> a data, o nome do arquivo e o código do vídeo publicado, para não enviar o mesmo vídeo duas vezes.</li>
+    </ul>
+  </section>
+  <section>
+    <h2>Para que os dados são usados</h2>
+    <p>Somente para publicar os vídeos no YouTube. Os dados não são usados para publicidade nem para criar perfis.</p>
+  </section>
+  <section>
+    <h2>Onde ficam e com quem são compartilhados</h2>
+    <p>Os vídeos, os textos, o registro e a chave de acesso ficam em um repositório privado do dono no GitHub, que também executa o envio. A chave fica guardada na área de segredos do GitHub. Os vídeos e textos são enviados ao YouTube. Não há compartilhamento com outras empresas.</p>
+  </section>
+  <section>
+    <h2>YouTube e Google</h2>
+    <p>O app usa os Serviços de API do YouTube. Ao usá-lo, valem também os <a href="https://www.youtube.com/t/terms" rel="noopener">Termos de Serviço do YouTube</a> e a <a href="https://policies.google.com/privacy" rel="noopener">Política de Privacidade do Google</a>.</p>
+  </section>
+  <section>
+    <h2>Como remover o acesso e apagar os dados</h2>
+    <p>O acesso pode ser retirado a qualquer momento em <a href="https://myaccount.google.com/permissions" rel="noopener">myaccount.google.com/permissions</a>. Os dados guardados ficam no repositório até serem apagados pelo dono. Pedidos sobre dados pessoais (LGPD) podem ser feitos pelo e-mail <a href="mailto:contato@bosyn.com.br">contato@bosyn.com.br</a>.</p>
+  </section>
+  <section>
+    <h2>Mudanças nesta política</h2>
+    <p>Se esta política mudar, a nova versão será publicada nesta mesma página, com a data atualizada no topo.</p>
+  </section>
+  <section>
+    <h2>Contato</h2>
+    <div class="contato">
+      <b>Alex Figueiras</b><br>
+      E-mail: <a href="mailto:contato@bosyn.com.br">contato@bosyn.com.br</a>
+    </div>
+  </section>
+
+</main>
+</body>
+</html>

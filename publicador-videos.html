@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Publicador de Videos</title>
+<style>
+  :root{--bg:#fbf7f1;--card:#fff;--fg:#2b2238;--muted:#6d6380;--accent:#5b3ee0;--line:#e7dfd3}
+  @media (prefers-color-scheme: dark){:root:not([data-theme="light"]){--bg:#17131f;--card:#211b2c;--fg:#efe9f6;--muted:#ada3bf;--accent:#a996ff;--line:#352d44}}
+  :root[data-theme="dark"]{--bg:#17131f;--card:#211b2c;--fg:#efe9f6;--muted:#ada3bf;--accent:#a996ff;--line:#352d44}
+  html,body{background:var(--bg)}
+  body{color:var(--fg);font:16px/1.65 system-ui,-apple-system,"Segoe UI",sans-serif;margin:0;padding:0 16px}
+  main{max-width:680px;margin:0 auto;padding:40px 0 64px}
+  h1{font-size:clamp(26px,6vw,34px);line-height:1.15;margin:0 0 6px}
+  .meta{color:var(--muted);font-size:14px;margin:0 0 8px}
+  h2{font-size:20px;color:var(--accent);margin:0 0 8px}
+  section{padding:20px 0;border-top:1px solid var(--line)}
+  p,li{max-width:65ch}
+  ul{padding-left:20px}
+  a{color:var(--accent);font-weight:600}
+  .contato{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px}
+</style>
+</head>
+<body>
+<main>
+  <h1>Publicador de Videos</h1>
+  <p class="meta">Ferramenta de uso próprio de Alex Figueiras</p>
+
+  <section>
+    <h2>O que faz</h2>
+    <p>O Publicador de Videos envia vídeos do próprio dono para o canal dele no YouTube, com título, descrição, tags e privacidade definidos antes do envio. Ele usa a API oficial do YouTube (YouTube API Services).</p>
+  </section>
+  <section>
+    <h2>Acesso à conta Google</h2>
+    <p>A única permissão pedida é a de enviar e gerenciar vídeos no YouTube (<code>youtube.upload</code>). Ela serve somente para publicar os vídeos escolhidos pelo dono do canal. O app não é oferecido ao público.</p>
+  </section>
+  <section>
+    <h2>Privacidade e contato</h2>
+    <p><a href="politica-publicador-videos.html">Política de Privacidade</a></p>
+    <p>E-mail: <a href="mailto:contato@bosyn.com.br">contato@bosyn.com.br</a></p>
+  </section>
+
+</main>
+</body>
+</html>
